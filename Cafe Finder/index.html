@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Welcome section -->
+  <div id="welcome">
+    <h1>☕ Welcome to Cafe Finder</h1>
+    <p>Discover the best cafés near you in one click!</p>
+    <button id="startBtn">Find My Cafes</button>
+  </div>
+
+  <!-- Search area -->
+  <div id="searchArea" style="display:none;">
+    <input type="text" id="searchInput" placeholder="🔍 Enter city or area name (e.g. Coimbatore)">
+    <button id="searchBtn">Search</button>
+    <button id="savedBtn">❤️ View Saved Cafes</button>
+    <button id="backBtn" style="display:none;">⬅️ Back to Main</button>
+  </div>
+
+  <!-- Output area -->
+  <div id="output" style="display:none;"></div>
+
+  <!-- Step 13.1: Hammer.js + Main Script -->
+  <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8/hammer.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

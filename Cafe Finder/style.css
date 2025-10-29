@@ -1,0 +1,62 @@
+/* ===== Search Bar ===== */
+#searchArea {
+  margin-top: 20px;
+}
+
+#searchInput {
+  padding: 10px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+#searchBtn {
+  padding: 10px 20px;
+  background-color: #007AFF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#searchBtn:hover {
+  background-color: #005FCC;
+}
+
+/* ===== Cafe Card (with Swipe Animation) ===== */
+.cafe-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px auto;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Swipe Left Animation */
+.cafe-card.swipe-left {
+  transform: translateX(-150%) rotate(-10deg);
+  opacity: 0;
+}
+
+/* Swipe Right Animation */
+.cafe-card.swipe-right {
+  transform: translateX(150%) rotate(10deg);
+  opacity: 0;
+}
+
+/* ===== Back Button Style (Step 14.3) ===== */
+#backBtn {
+  background-color: #555;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#backBtn:hover {
+  background-color: #333;
+}
